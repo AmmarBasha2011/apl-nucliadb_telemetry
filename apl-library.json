@@ -1,0 +1,20 @@
+{
+  "name": "nucliadb_telemetry",
+  "package": "nucliadb-telemetry",
+  "version": "1.0.0",
+  "title": "مكتبة nucliadb_telemetry للغة APL",
+  "description": "مكتبة nucliadb_telemetry للغة APL. كلمات عربية للغة APL تلف حزمة nucliadb_telemetry.",
+  "entry": "nucliadb_telemetry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nucliadb-telemetry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nucliadb_telemetry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nucliadb_telemetry"
+}
