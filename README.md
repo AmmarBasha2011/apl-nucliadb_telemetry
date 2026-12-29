@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة nucliadb_telemetry للغة APL
 
 مكتبة nucliadb_telemetry للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nucliadb_telemetry`.
